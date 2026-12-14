@@ -88,5 +88,12 @@ gives 5100 bytes instead of 5191.
 
 ## Licences
 
-Each file keeps its own SPDX header: `lib/kernel/src/interfaces/PackedUserOperation.sol` is
-GPL-3.0, the other nine are MIT. The files are redistributed unchanged under those licences.
+Each file keeps its own SPDX header and is redistributed unchanged under that licence. The licence
+texts, copied from the upstream commits named above, are in `LICENSES/`:
+
+| Files | Licence text |
+| --- | --- |
+| `src/*.sol` | `LICENSES/MIT-zerodev-kernel-7579-plugins.txt` |
+| `lib/kernel/src/**`, except the file below | `LICENSES/MIT-zerodev-kernel.txt` |
+| `lib/kernel/src/interfaces/PackedUserOperation.sol` (header `GPL-3.0`) | `LICENSES/GPL-3.0.txt`, from `eth-infinitism/account-abstraction` `v0.7.0`, where the interface originates |
+| `lib/openzeppelin-contracts/contracts/utils/Base64.sol` | `LICENSES/MIT-openzeppelin-contracts.txt`, and `LICENSES/MIT-brechtpd-base64.txt` for the implementation the file credits |
